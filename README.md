@@ -18,6 +18,8 @@ The goal is to share reusable ideas and learning resources so students, analysts
 | [Toll Manufacturing Utilization](Projects/Toll-Manufacturing/) | Vehicle utilization and operational KPI analysis | Documentation scaffold |
 | [MRP & PR Dashboards](Projects/MRP-PR-Dashboards/) | Material requirements and purchase requisition visibility | Documentation scaffold |
 
+| [Renewable Energy Battery Storage Research](Research/Graduation-Project/) | Literature-based study of lithium-ion and aqueous zinc-ion batteries for wind and solar energy storage | In progress |
+
 The project pages describe the known objectives and intended learning scope. They do **not** claim that original company systems, source files, or dashboards are included. Implementations will be added only when they can be safely recreated using original code and synthetic or public data.
 
 ## Repository principles
