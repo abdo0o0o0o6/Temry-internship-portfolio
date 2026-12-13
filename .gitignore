@@ -1,0 +1,26 @@
+# Excel temporary/lock files
+~$*.xlsx
+~$*.xlsm
+*.tmp
+
+# Power BI local/cache files
+.cache/
+*.pbix.autorecovery
+
+# Databases and local data (never commit real company data)
+*.accdb
+*.mdb
+*.duckdb
+*.db
+/data/
+/private-data/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
